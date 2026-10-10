@@ -12,7 +12,7 @@ Ve proje geliştirmeyi kolaylaştıran JavaScript kütüphanesi.<br />
 * Bu teknikler ile, tamamen özelleştirilebilir ve dinamik uygulamalar geliştirilebilmektedir.
 * Kullanılan programlama dili JavaScript'dir. Projeler, tarayıcı veya WebView üzerinde çalıştırılabilir.
 
-NOT: Bu proje artık güncellenmeyecek; güncel örnekler için basic.js-examples projesini takip edebilirsiniz.
+NOT: Bu proje artık güncellenmeyecek; güncel örnekler için [js-components](https://github.com/bug7a/js-components) projesini takip edebilirsiniz.
 
 ### Örnek Projelerden Bazıları
 
